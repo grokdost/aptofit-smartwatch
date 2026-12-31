@@ -14,3 +14,7 @@
 - https://watchranker.com/aptofit-trackpro-review-can-you-trust-its-glucose-and-fitness-readings/
 - https://rottenwifi.com/aptofit-trackpro-review-can-you-trust-its-glucose-and-fitness-readings/
 - https://www.theconsumerratings.com/aptofit-smartwatch-reviews/
+
+## Dec 31 update (2026-12-31)
+- Title kept in USA Website format
+- Official/public review source: https://us-aptofit.com/ and https://www.healthinsiders.com/aptofit-smartwatch-review
